@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 21:42 UTC",
+  "generated_at": "2026-12-04 11:11 UTC",
   "portfolio_value": 1611327,
   "market_indices": {
     "QQQ": {
@@ -221,10 +221,10 @@
     "pct_above_50sma": 44.2,
     "above_50sma": 34,
     "total": 77,
-    "advancing": 27,
-    "declining": 50,
-    "ad_ratio": 0.54,
-    "near_highs": 16,
+    "advancing": 28,
+    "declining": 49,
+    "ad_ratio": 0.57,
+    "near_highs": 17,
     "near_lows": 5
   },
   "sectors": {
